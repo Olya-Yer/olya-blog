@@ -8,7 +8,7 @@ export function Avatar() {
         className="absolute inset-0 -m-1 rounded-full bg-accent/40 blur-md"
       />
       <Image
-        src="/profile.png"
+        src="/profile.jpg"
         alt="Portrait of Olya Yeritspokhyan"
         width={144}
         height={144}
