@@ -24,7 +24,7 @@ export default async function Home() {
 
           <p className="max-w-xl text-base leading-relaxed text-ink-soft sm:text-lg">
             I&apos;m <strong className="text-ink">{site.author}</strong>, a senior
-            mobile engineer with 6+ years building iOS and cross-platform apps
+            mobile engineer with 8+ years building iOS and cross-platform apps
             in Swift, SwiftUI, and Flutter. This is where I share notes from
             the trenches — mobile architecture, state management, and the
             small details that make apps feel alive.
